@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 const WhatsAppButton = ({ 
-  phoneNumber = "+918448443047", 
+  phoneNumber = "+919557153296", 
   message = "Hi! I'm interested in your real estate services.", 
   buttonText = "Chat on WhatsApp",
   variant = "floating" // primary, secondary, floating

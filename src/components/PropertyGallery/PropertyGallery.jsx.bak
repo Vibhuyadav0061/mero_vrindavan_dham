@@ -118,7 +118,7 @@ const PropertyGallery = () => {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'm interested in Mero Vrindavan Dham Township plots and land development in Vrindavan , Mathura. I saw the development gallery and would like to know more about available plots and pricing.";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');

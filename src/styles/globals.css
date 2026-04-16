@@ -110,10 +110,7 @@ a {
   transition: var(--transition-fast);
 }
 
-a:hover {
-  color: var(--primary-navy);
-  text-decoration: underline;
-}
+
 
 a:focus {
   outline: 2px solid var(--accent-gold);

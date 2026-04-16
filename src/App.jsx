@@ -23,7 +23,7 @@ function App() {
         "name": "Mero Vrindavan Dham Township",
         "description": "Premium residential and investment plots on Mathura , Yamuna Express Way, Vrindavan. Close to Jewar Airport and Film City with modern amenities and infrastructure.",
         "url": "https://merovrindavandham.com",
-        "telephone": "+91-8448443047",
+        "telephone": "+91-9557153296",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Mathura , Yamuna Express Way",
@@ -55,7 +55,7 @@ function App() {
         "image": "https://merovrindavandhamplots.com/images/platinum-city-logo.jpg",
         "@id": "https://merovrindavandhamplots.com",
         "url": "https://merovrindavandhamplots.com",
-        "telephone": "+91-8448443047",
+        "telephone": "+91-9557153296",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Mathura , Yamuna Express Way",
@@ -159,9 +159,9 @@ function App() {
         </section>
         
         {/* Amenities Section */}
-        <section id="amenities">
+        {/* <section id="amenities">
           <Amenities />
-        </section>
+        </section> */}
         
         {/* Process Section */}
         <section id="process">
@@ -185,7 +185,7 @@ function App() {
       
       {/* Floating WhatsApp Button */}
       {/* <WhatsAppButton 
-        phoneNumber="+918448443047"
+        phoneNumber="+919557153296"
         message="Hi! I'm interested in Mero Vrindavan Dham Township plots in Vrindavan, Mathura. Can we chat?"
         variant="floating"
       /> */}

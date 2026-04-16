@@ -41,7 +41,7 @@ const Features = () => {
   ];
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'm interested in Mero Vrindavan Dham Township features in Vrindavan, Mathura. Can you provide more information?";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');

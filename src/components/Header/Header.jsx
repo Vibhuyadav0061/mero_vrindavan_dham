@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import './Header.css';
-import merovrindavandhamlogo from '../../assets/images/PlatinumLogo.png';
+import merovrindavandhamlogo from '../../assets/siteImages/Vrindavanlogo.png';
 
 
 const Header = () => {
@@ -11,7 +11,7 @@ const Header = () => {
   const menuItems = [
     { label: 'HOME', href: '#home', id: 'home' },
     { label: 'PLOTS', href: '#gallery', id: 'gallery' },
-    { label: 'AMENITIES', href: '#amenities', id: 'amenities' },
+    // { label: 'AMENITIES', href: '#amenities', id: 'amenities' },
     { label: 'PROCESS', href: '#process', id: 'process' },
     { label: 'LOCATION', href: '#location', id: 'location' },
     { label: 'FAQ', href: '#faq', id: 'faq' },
@@ -47,7 +47,7 @@ const Header = () => {
   }, []);
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'd like to talk about Mero Vrindavan Dham Township services in Vrindavan, Mathura.";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
@@ -102,8 +102,9 @@ const Header = () => {
               <img src={merovrindavandhamlogo} alt="Mero Vrindavan Dham Township" />
             </div>
             <div className="header__logo-text">
-              <div className="header__logo-main">
-                <span className="header__logo-accent">MERO VRINDAVAN DHAM</span>
+              <div className="header__logo-main flex flex-col">
+                <span className="header__logo-accent">MERO VRINDAVAN</span>
+                <span className="header__logo-accent">DHAM</span>
               </div>
               {/* <div className="header__logo-sub">TOWNSHIP</div> */}
             </div>

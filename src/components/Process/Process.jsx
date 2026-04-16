@@ -56,14 +56,14 @@ const Process = () => {
   ];
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'd like to know more about your property buying process and get started with my property journey in Mero Vrindavan Dham Vrindavan, Mathura.";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
 
   const handleScheduleCall = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'd like to schedule a consultation call to discuss my property requirements for Mero Vrindavan Dham plots in Vrindavan, Mathura.";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');

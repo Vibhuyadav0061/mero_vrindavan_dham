@@ -1,16 +1,17 @@
 import './Hero.css';
-import heroBgImage from '../../assets/images/Platinumcitybuilding.jpeg';
+// import heroBgImage from '../../assets/images/Platinumcitybuilding.jpeg';
+import heroBgImage from '../../assets/siteImages/premmandir.jpeg';
 
 const Hero = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'm interested in Mero Vrindavan Dham Township properties in ,Vrindavan , Mathura. Can you provide more information?";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
   const handleBrochurDownload = () =>{
     const link = document.createElement('a'); 
-    link.href = '/THE Mero Vrindavan Dham (Brochure).pdf';
+    link.href = '/Brochure.pdf';
     link.download = "Brochure.pdf";
     document.body.appendChild(link);
     link.click(); 
@@ -41,9 +42,9 @@ const Hero = () => {
         </h1>
         
         <p className="hero-subtitle">
-          Discover premium plots where modern living meets natural beauty in{' '}
-          <span className="hero-subtitle-highlight">Vrindavan , Mathura</span>. More than just land – 
-          it's where your family's future begins.
+          Discover premium plots in Vrindavan, Mathura — where modern living blends seamlessly with natural beauty. {' '}
+          <span className="hero-subtitle-highlight">Vrindavan , Mathura</span>. More than just land, it’s the foundation for your family’s future. – 
+         Premium plots starting from <b className='text-amber-400'>₹16,000</b> onwards.
         </p>
         
         <div className="hero-cta-wrapper">

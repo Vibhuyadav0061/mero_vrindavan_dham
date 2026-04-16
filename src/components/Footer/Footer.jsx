@@ -1,10 +1,10 @@
 import './Footer.css';
-import merovrindavandhamlogo from '../../assets/images/PlatinumLogo.png';
+import merovrindavandhamlogo from '../../assets/siteImages/VrindavanLogo.png';
 
 
 const Footer = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "+918448443047";
+    const phoneNumber = "+919557153296";
     const message = "Hi! I'm interested in Mero Vrindavan Dham Township in Vrindavan , Mathura. Can you provide more information?";
     const url = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
@@ -17,8 +17,8 @@ const Footer = () => {
   const handleSocialClick = (platform) => {
     const socialLinks = {
       facebook: "https://facebook.com/merovrindavandham",
-      instagram: "https://www.instagram.com/the_platinum_city/",
-      youtube: "https://www.youtube.com/channel/UCo_kzHU--sSTQ5DHkk7U9sw"
+      instagram: "https://www.instagram.com/merovrindavandham2026/",
+      youtube: "https://www.youtube.com/@merovrindavandham2026"
     };
     window.open(socialLinks[platform], '_blank');
   };
@@ -33,7 +33,6 @@ const Footer = () => {
   const quickLinks = [
     { label: 'Home', sectionId: 'home' },
     { label: 'Plots', sectionId: 'gallery' },
-    { label: 'Amenities', sectionId: 'amenities' },
     { label: 'Process', sectionId: 'process' },
     { label: 'Location', sectionId: 'location' },
     { label: 'FAQs', sectionId: 'faq' },
@@ -95,7 +94,7 @@ const Footer = () => {
               </li>
               <li>
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
-                <span>+91 8448443049 / 47</span>
+                <span>+91 9557153296 / 47</span>
               </li>
             </ul>
           </address>

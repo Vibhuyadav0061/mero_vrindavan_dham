@@ -1,16 +1,17 @@
 import { useState } from "react";
 import "./Plans.css";
 import layoutPlanImage from "../../assets/images/layout plan.jpg";
-import paymentPlan from '../../assets/images/paymentPlan.jpeg';
+import paymentPlan from '/PaymentPlan.jpeg';
 import masterPlan from '../../assets/images/Platinum master plan.png';
-import brochurFirstPage from '../../assets/images/PlatinumBrochur1stPage.png';
+import brochurFirstPage from '/BrochurFront.jpeg';
+import BSP from '/BSP.jpeg';
 
 const Plans = () => {
   const [activePlan, setActivePlan] = useState("brochure");
 
   const handleDownloadBrochure = () => {
     // Create a temporary link element
-    window.open('/THE Mero Vrindavan Dham (Brochure).pdf', '_blank');
+    window.open('/Brochure.pdf', '_blank');
   };
 
   const handleLayoutClick = () => {
@@ -50,7 +51,7 @@ const Plans = () => {
             Brochure Preview
           </button>
 
-          <button
+          {/* <button
             className={`tab-btn ${activePlan === "layout" ? "active" : ""}`}
             onClick={() => setActivePlan("layout")}
           >
@@ -62,8 +63,13 @@ const Plans = () => {
             onClick={() => setActivePlan("master")}
           >
             Master Plan
+          </button> */}
+          <button
+            className={`tab-btn ${activePlan === "bsp" ? "active" : ""}`}
+            onClick={() => setActivePlan("bsp")}
+          >
+            BSP
           </button>
-
           <button
             className={`tab-btn ${activePlan === "payment" ? "active" : ""}`}
             onClick={() => setActivePlan("payment")}
@@ -83,19 +89,26 @@ const Plans = () => {
             />
           )}
 
-          {activePlan === "layout" && (
+          {/* {activePlan === "layout" && (
             <img
               src={layoutPlanImage}
               alt="Layout Plan"
               className="plan-image"
             />
-          )}
+          )} */}
 
-          {activePlan === "master" && (
+          {/* {activePlan === "master" && (
             <img
               src={masterPlan}
               alt="Master Plan"
               className="plan-image"
+            />
+          )} */}
+           {activePlan === "bsp" && (
+            <img
+              src={BSP}
+              alt="BSP"
+              className="bsp-image"
             />
           )}
 

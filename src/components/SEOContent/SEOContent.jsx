@@ -46,7 +46,7 @@ const SEOContent = () => {
     { 
       id: 'invest-vrindavan', 
       title: 'Invest in Vrindavan',
-      content: 'Mero Vrindavan Dham Township presents a golden opportunity to own a piece of land in one of India\'s most sacred and rapidly developing areas. Our premium plots, ranging from 100 to 200 square yards, are designed to meet diverse investment and residential needs.',
+      content: 'Mero Vrindavan Dham Township presents a golden opportunity to own a piece of land in one of India\'s most sacred and rapidly developing areas. Our premium plots, ranging from 60 to 200 square yards, are designed to meet diverse investment and residential needs.',
     },
     { 
       id: 'Yamuna Express Way-advantage', 
@@ -61,7 +61,7 @@ const SEOContent = () => {
     { 
       id: 'plots-pricing', 
       title: 'Plots & Pricing',
-      content: 'We offer a variety of plot sizes with transparent pricing to fit your budget and aspirations. Our team provides detailed information on all associated costs, ensuring a clear and straightforward investment process.',
+      content: 'We offer a variety of plot sizes with transparent pricing to suit your budget and future plans. Our basic plots are priced at ₹16,000 per sq. yard, corner plots at ₹18,000 per sq. yard, and commercial plots at ₹20,000 per sq. yard. Every cost is clearly communicated upfront, ensuring a smooth and hassle-free investment experience. With complete transparency and professional guidance, you can invest with total confidence.',
     },
     { 
       id: 'legal-docs', 
@@ -96,7 +96,7 @@ const SEOContent = () => {
                 </li>
               ))}
             </ul>
-             <a href="https://wa.me/918448443047" target="_blank" rel="noopener noreferrer" className="sidebar-cta-button">
+             <a href="https://wa.me/919557153296" target="_blank" rel="noopener noreferrer" className="sidebar-cta-button">
               💬 WhatsApp Inquiry
             </a>
           </div>

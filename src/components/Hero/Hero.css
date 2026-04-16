@@ -13,14 +13,15 @@
   position: relative;
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-end; /* Align content to the bottom */
   justify-content: center;
   text-align: center;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   overflow: hidden;
-  padding-top: 0; /* Remove padding since header is transparent */
+  padding-top: 120px; /* Increased padding */
+  padding-bottom: 80px; /* Added bottom padding */
 }
 
 .hero-section::before {

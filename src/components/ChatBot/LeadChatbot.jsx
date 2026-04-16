@@ -1,4 +1,4 @@
-﻿import { useState, useEffect, useRef } from "react";
+﻿import { useState, useEffect, useRef, use } from "react";
 
 const steps = [
   {
@@ -37,7 +37,11 @@ export default function LeadChatBot() {
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, step]);
-
+ useEffect(() => {
+    setTimeout(() => {
+      setIsOpen(true);
+    }, 5000);
+  }, []);
   const currentStep = steps[step];
 
   const playNotificationSound = () => {
@@ -61,7 +65,7 @@ export default function LeadChatBot() {
   };
 
   const handleWhatsAppRedirect = (finalAnswers) => {
-    const phoneNumber = "918448443047";
+    const phoneNumber = "919557153296";
     let message = "Hello, I am interested in Mero Vrindavan Dham Plots.\n\nHere are my details:\n";
     
     if (finalAnswers.name) message += `- Name: ${finalAnswers.name}\n`;
@@ -136,7 +140,45 @@ export default function LeadChatBot() {
         {isOpen ? (
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         ) : (
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bubbleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        {/* FIX: style is now an object {{ ... }} */}
+        <stop offset="0%" style={{ stopColor: "#FFEB3B", stopOpacity: 1 }} />
+        <stop offset="100%" style={{ stopColor: "#FBC02D", stopOpacity: 1 }} />
+      </linearGradient>
+      
+      <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1" />
+        <feOffset dx="1" dy="2" result="offsetblur" />
+        <feComponentTransfer>
+          <feFuncA type="linear" slope="0.3" />
+        </feComponentTransfer>
+        <feMerge>
+          <feMergeNode />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+    </defs>
+
+    <path 
+      d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" 
+      fill="url(#bubbleGradient)" 
+      filter="url(#softShadow)"
+      stroke="#F57F17" 
+      strokeWidth="0.5" // Note: camelCase for React
+      strokeLinecap="round" 
+      strokeLinejoin="round"
+    />
+    
+    <path 
+      d="M19 5H7C5.89543 5 5 5.89543 5 7" 
+      stroke="white" 
+      strokeWidth="0.8" 
+      strokeLinecap="round" 
+      opacity="0.4"
+    />
+  </svg>
         )}
       </button>
 

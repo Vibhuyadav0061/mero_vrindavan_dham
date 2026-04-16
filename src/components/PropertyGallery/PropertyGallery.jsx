@@ -1,55 +1,101 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import './PropertyGallery.css';
+import markedSiteImage from '../../assets/siteImages/MarkedSite.png';
+import SiteRoadView from '../../assets/siteImages/SiteRoadView.png';
+import site1 from '../../assets/siteImages/site1.jpeg';
+import site2 from '../../assets/siteImages/site2.jpeg';
+import site3 from '../../assets/siteImages/site3.jpeg';
+import site4 from '../../assets/siteImages/site4.jpeg';
+import video from '../../assets/siteImages/siteVideo.mp4';
 
 const PropertyGallery = () => {
-  const galleryImages = [
+  const galleryItems = [
     {
       id: 1,
       title: 'Serene Environment',
-      image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      media: markedSiteImage,
+      type: 'image',
     },
     {
       id: 2,
       title: 'Modern Infrastructure',
-      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      media: SiteRoadView,
+      type: 'image',
     },
     {
       id: 3,
       title: 'Luxurious Living',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      media: site1,
+      type: 'image',
     },
     {
       id: 4,
       title: 'Quality Construction',
-      image: 'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      media: site2,
+      type: 'image',
     },
     {
-        id: 5,
-        title: 'Spacious Plots',
-        image: 'https://images.unsplash.com/photo-1600298881974-6be191ceeda1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      },
-      {
-        id: 6,
-        title: 'Green Spaces',
-        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      },
+      id: 5,
+      title: 'Spacious Plots',
+      media: site3,
+      type: 'image',
+    },
+    {
+      id: 6,
+      title: 'Green Spaces',
+      media: site4,
+      type: 'image',
+    },
+    {
+      id: 7,
+      title: 'Site Tour',
+      media: video,
+      type: 'video',
+    },
   ];
+
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.play().catch(error => {
+        // Autoplay was prevented.
+        console.error("Autoplay was prevented:", error);
+      });
+    }
+  }, []);
 
   return (
     <section className="gallery-section">
       <div className="gallery-container">
         <div className="gallery-header">
-          <h2 className="gallery-title">Development Gallery</h2>
+           <div className="process-badge">
+            <div className="process-badge-icon"></div>
+            Our Gallery
+          </div>
+          <h2 className="gallery-title">Site Gallery</h2>
           <p className="gallery-description">
             A glimpse into the quality and craftsmanship of our properties.
           </p>
         </div>
         <div className="gallery-grid">
-          {galleryImages.map((image) => (
-            <div key={image.id} className="gallery-item">
-              <img src={image.image} alt={image.title} className="gallery-image" />
+          {galleryItems.map((item) => (
+            <div key={item.id} className={`gallery-item ${item.type === 'video' ? 'gallery-item-video' : ''}`}>
+              {item.type === 'image' ? (
+                <img src={item.media} alt={item.title} className="gallery-media" />
+              ) : (
+                <video 
+                  ref={videoRef}
+                  src={item.media} 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  className="gallery-media" 
+                />
+              )}
               <div className="gallery-item-overlay">
-                <h3 className="gallery-item-title">{image.title}</h3>
+                <h3 className="gallery-item-title">{item.title}</h3>
               </div>
             </div>
           ))}

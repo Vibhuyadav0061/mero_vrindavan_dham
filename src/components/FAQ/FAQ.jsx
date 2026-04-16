@@ -17,8 +17,8 @@ const FAQ = () => {
     },
     {
       id: 3,
-      question: "What plot sizes are available in Mero Vrindavan Dham?",
-      answer: "We offer flexible plot sizes ranging from 100 sq yard to 200 sq yard. Available options include: 100 sq yard (₹23,99,900), 120 sq yard (₹28,79,880), 150 sq yard (₹35,99,850), and premium  plots of 200 sq yard (₹47,99,800). All plots come with proper demarcation and clear boundaries."
+      question: "What are the plot prices in Mero Vrindavan Dham?",
+      answer: "We offer a variety of plots to suit your needs. Normal plots are priced at ₹16,000 per square yard. Corner plots are available for ₹18,000 per square yard, and commercial plots are priced at ₹20,000 per square yard. We offer flexible plot sizes ranging from 60 sq yard to 200 sq yard."
     },
     {
       id: 4,
@@ -38,12 +38,12 @@ const FAQ = () => {
     {
       id: 7,
       question: "How to book a plot in Mero Vrindavan Dham?",
-      answer: "Booking is simple and transparent. Contact us at +91-8448443047 or visit our site office. Our process includes: site visit, plot selection, documentation verification, booking amount payment, and completion of legal formalities. We provide end-to-end assistance."
+      answer: "Booking is simple and transparent. Contact us at +91-9557153296 or visit our site office. Our process includes: site visit, plot selection, documentation verification, booking amount payment, and completion of legal formalities. We provide end-to-end assistance."
     },
     {
       id: 8,
       question: "What is the payment plan for Mero Vrindavan Dham plots?",
-      answer: "We offer flexible payment plans to suit different budgets. Options include: one-time payment with attractive discounts, EMI plans up to 24 months, and construction-linked payment plans. Down payment starts from 20% with easy installment options."
+      answer: "We offer flexible payment plans to suit different budgets. Options include: one-time payment with attractive discounts, EMI plans up to 12 months, and construction-linked payment plans. Down payment starts from ₹11,000 with easy installment options."
     },
     {
       id: 9,
@@ -143,10 +143,10 @@ const FAQ = () => {
             Mero Vrindavan Dham plots in Vrindavan, investment opportunities, or booking process.
           </p>
           <div className="faq-cta-buttons">
-            <a href="tel:+918448443047" className="faq-cta-button primary">
-              📞 Call Expert: +91-8448443049
+            <a href="tel:+919557153296" className="faq-cta-button primary">
+              📞 Call Expert: +91-9557153296
             </a>
-            <a href="https://wa.me/918448443047" className="faq-cta-button secondary">
+            <a href="https://wa.me/919557153296" className="faq-cta-button secondary">
               💬 WhatsApp Query
             </a>
           </div>
